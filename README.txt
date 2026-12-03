@@ -137,8 +137,8 @@ Akun dibuat dari nilai di `.env`. Contoh nilai awal pada berkas contoh:
 
 | Peran | Email | Kata sandi |
 |---|---|---|
-| Admin Aplikasi | admin@jalanku.com | sesuai `ADMIN_PASSWORD` |
-| Petugas Dinas PU | petugas@jalanku.com | sesuai `PETUGAS_PASSWORD` |
+| Admin Aplikasi | Email dari Adminnya | sesuai `ADMIN_PASSWORD` |
+| Petugas Dinas PU | Email dari Petugasnya | sesuai `PETUGAS_PASSWORD` |
 
 Ganti kata sandi bawaan sebelum aplikasi dipakai di luar komputer sendiri (menu **Ubah Password**).
 
