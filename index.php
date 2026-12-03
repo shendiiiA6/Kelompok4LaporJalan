@@ -2,6 +2,7 @@
 require_once 'includes/fungsi.php';
 require_once 'includes/fungsi.php';
 
+
 //langsung menuju dashboard sesuai role
 if (!empty($_SESSION['user'])) {
   pindah(beranda($_SESSION['user']['role']));
