@@ -1,0 +1,4 @@
+# Blokir eksekusi file PHP di folder upload (gambar tetap bisa dibuka)
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>
