@@ -174,10 +174,9 @@ Ganti kata sandi bawaan sebelum aplikasi dipakai di luar komputer sendiri (menu 
 
 ## Tim Pengembang
 
-| Nama | NIM | Peran |
+| Nama | NPM | Peran |
 |---|---|---|
-| [Nama anggota 1] | [NIM] | [Peran] |
-| [Nama anggota 2] | [NIM] | [Peran] |
-| [Nama anggota 3] | [NIM] | [Peran] |
-
-Dosen pembimbing: [Nama dosen]
+| [Galang Gemilang] | [2507071010] | [Ketua] |
+| [Rahmawati] | [2507071014] | [Anggota] |
+| [Muhammad Abbas Marzuki] | [2507071022] | [Anggota] |
+| [Shendi Adha Fillian] | [2507071018] | [Anggota] |
