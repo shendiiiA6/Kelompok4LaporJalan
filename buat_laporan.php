@@ -151,7 +151,7 @@ include 'includes/header.php';
   }
   document.getElementById('b-lihat').onclick = lihat;
   document.getElementById('b-cari').onclick = function() {
-    window.open('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(alamat() || 'Indonesia'), '_blank', 'noopener');
+    window.open('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(alamat() || 'Lampung'), '_blank', 'noopener');
   };
   //mengambil koordinat lokasi pengguna menggunakan GPS browser
   document.getElementById('b-gps').onclick = function() {
