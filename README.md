@@ -53,7 +53,7 @@ Tabel `laporan`, `riwayat_status`, dan `notifikasi` terhubung dengan foreign key
 
 ## Tim Pengembang
 
-[Galang Gemilang] - [2507071010] [Ketua]
-[Rahmawati] - [2507071014]
-[Muhammad Abbas Marzuki] - [2507071022]
-[Shendi Adha Fillian] - [2507071018]
+- [Galang Gemilang] - [2507071010] [Ketua]
+- [Rahmawati] - [2507071014]
+- [Muhammad Abbas Marzuki] - [2507071022]
+- [Shendi Adha Fillian] - [2507071018]
