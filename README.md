@@ -18,13 +18,13 @@ Aplikasi web untuk melaporkan jalan rusak dengan foto dan lokasi Google Maps, la
 ## Setup
 
 1. Clone repo ini
-2. Taruh di folder `htdocs` / `www` (Laragon/XAMPP)
-3. Salin `.env.example` menjadi `.env`, lalu sesuaikan database dan akun admin/petugas
-4. Nyalakan Apache dan MySQL, lalu buka `http://localhost/lapor_jalan/setup.php` dan klik **Jalankan setup**
-5. Hapus file `setup.php`
-6. Akses di browser: `http://localhost/lapor_jalan/`
+2. Taruh di folder `htdocs` / `www` (Laragon/XAMPP) dengan nama folder `lapor_jalan`
+3. Buka phpMyAdmin, buat database baru bernama `jalanku_baru`
+4. Pilih database tersebut, buka tab **Import**, pilih file `database_lengkap.sql`, lalu klik **Import**
+5. Cek `koneksi.php`, pastikan `$db_name = 'jalanku_baru'` dan `BASE_URL` sesuai nama folder (`/lapor_jalan`)
+6. Nyalakan Apache dan MySQL, lalu akses di browser: `http://localhost/lapor_jalan/`
 
-Setup membuat database, semua tabel, serta akun admin dan petugas dari file `.env`.
+Import `database_lengkap.sql` membuat 7 tabel beserta foreign key, serta akun admin dan petugas. Pengguna baru cukup mendaftar lewat halaman **Daftar**.
 
 ## Akun Default
 
@@ -45,9 +45,15 @@ Ganti password setelah login pertama.
 
 Tabel `laporan`, `riwayat_status`, dan `notifikasi` terhubung dengan foreign key (RESTRICT, CASCADE, dan SET NULL).
 
+## Catatan
+
+- Lupa password belum mengirim email. Di localhost, tautan reset tampil di layar.
+- Dropdown wilayah dan peta membutuhkan koneksi internet.
+- Folder `uploads` harus bisa ditulis agar foto laporan tersimpan.
+
 ## Tim Pengembang
 
-- [Galang Gemilang] - [2507071010] [Ketua]
-- [Rahmawati] - [2507071014]
-- [Muhammad Abbas Marzuki] - [2507071022]
-- [Shendi Adha Fillian] - [2507071018]
+[Galang Gemilang] - [2507071010] [Ketua]
+[Rahmawati] - [2507071014]
+[Muhammad Abbas Marzuki] - [2507071022]
+[Shendi Adha Fillian] - [2507071018]
