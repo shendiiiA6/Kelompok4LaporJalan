@@ -15,7 +15,7 @@ Aplikasi web untuk melaporkan jalan rusak dengan foto dan lokasi Google Maps, la
 - **Petugas Dinas PU:** mengubah status laporan (Menunggu, Diverifikasi, Diproses, Selesai, Ditolak) beserta catatan untuk pelapor
 - Riwayat status dan notifikasi otomatis setiap status berubah
 
-## Setup
+## Installasi
 
 1. Clone repo ini
 2. Taruh di folder `htdocs` / `www` (Laragon/XAMPP) dengan nama folder `lapor_jalan`
